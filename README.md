@@ -1,30 +1,23 @@
-<img src="./assets/engineering-lab.svg" alt="darkdr1ver — Personal Engineering Lab" width="100%">
+<img src="./assets/engineering-lab.svg" width="100%" alt="darkdr1ver — Personal Engineering Lab">
 
-**Security solutions architect · Systems engineer · AI researcher**
+<img src="./assets/operator-dossier.svg" width="100%" alt="Operator profile: Security Solutions Architect; teacher, School 21, cybersecurity internship, security presales and MEPhI.">
 
-I build and investigate practical systems at the intersection of cybersecurity, infrastructure automation and autonomous AI.
+<img src="./assets/field-missions.svg" width="100%" alt="Field missions: NDR pilot with approved budget; sandbox integration shipped; IaC lab platform alpha; PCI DSS pre-audit engineering.">
 
-<br>
+<img src="./assets/engineering-inventory.svg" width="100%" alt="Engineering inventory: IaC platform, Redfish inventory, NDR sandbox integration, Stands, database pipeline.">
 
-<img src="./assets/lab-focus.svg" width="100%" alt="Engineering lab: cybersecurity; systems research; infrastructure; agentic AI; context engineering; data intelligence.">
+<img src="./assets/lab-research.svg" width="100%" alt="Current research: autonomous research, reproducible infrastructure and AI continuity.">
 
-<br>
+<img src="./assets/lab-toolkit.svg" width="100%" alt="Toolkit: scripting, systems, engineering and AI workflows.">
 
-<img src="./assets/lab-research.svg" width="100%" alt="Current research: goal-driven autonomous research, reproducible infrastructure, AI continuity.">
+<img src="./assets/achievements.svg" width="100%" alt="Selected achievements: vendor release, pilot success, MEPhI applied data analysis, T-Bank internship, Defense Ops, Network Detection Engineer, Database Firewall Engineer and Alfa CTF.">
 
-<br>
+<img src="./assets/archive-heading.svg" width="100%" alt="Public archive">
 
-<img src="./assets/lab-toolkit.svg" width="100%" alt="Toolkit: Python, Bash, PowerShell, SQL, Linux, Windows, VMware, Terraform, Ansible, Docker, Git, CI/CD, SQLite, Elastic, LLMs, MCP, agents and evaluation.">
+<a href="https://github.com/darkdr1ver/writeups"><img src="./assets/archive-writeups.svg" width="100%" alt="Open writeups repository"></a>
 
-### Selected public work
+<a href="https://github.com/darkdr1ver/useful-scripts"><img src="./assets/archive-scripts.svg" width="100%" alt="Open useful-scripts repository"></a>
 
-- [`writeups`](https://github.com/darkdr1ver/writeups) — Security write-ups and research notes.
-- [`useful-scripts`](https://github.com/darkdr1ver/useful-scripts) — Practical scripts and utilities.
+<a href="https://darkdr1ver.github.io/"><img src="./assets/archive-site.svg" width="100%" alt="Open full portfolio website"></a>
 
-<sub>Some engineering and research work remains private.</sub>
-
-<br>
-
-<img src="./assets/lab-principles.svg" width="100%" alt="Engineering principles: build what matters, automate what repeats, verify what works, keep knowledge portable.">
-
-<p align="center"><sub>SECURITY · SYSTEMS · AUTONOMOUS RESEARCH</sub></p>
+<img src="./assets/lab-footer.svg" width="100%" alt="Research. Architect. Automate. Verify.">
