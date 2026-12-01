@@ -1,23 +1,38 @@
-<img src="./assets/engineering-lab.svg" width="100%" alt="darkdr1ver — Personal Engineering Lab">
+<h1 align="center">Welcome to my profile!  <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/> <br>
+I am an InfoSec engineer (Pre-Sales) and student (MEPhI). <br>
+Network security / DB security / Integrity control / Compliance. <br>
+A little bit of DevSecOps. Also learning applied data analysis.</h1>
 
-<img src="./assets/operator-dossier.svg" width="100%" alt="Operator profile: Security Solutions Architect; teacher, School 21, cybersecurity internship, security presales and MEPhI.">
+<div align="center">
 
-<img src="./assets/field-missions.svg" width="100%" alt="Field missions: NDR pilot with approved budget; sandbox integration shipped; IaC lab platform alpha; PCI DSS pre-audit engineering.">
+### <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Toolbox" width="20" height="20"> Languages
 
-<img src="./assets/engineering-inventory.svg" width="100%" alt="Engineering inventory: IaC platform, Redfish inventory, NDR sandbox integration, Stands, database pipeline.">
+<div align="center">
+  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
+</div>
 
-<img src="./assets/lab-research.svg" width="100%" alt="Current research: autonomous research, reproducible infrastructure and AI continuity.">
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="20" height="20"> Tools :
 
-<img src="./assets/lab-toolkit.svg" width="100%" alt="Toolkit: scripting, systems, engineering and AI workflows.">
+<div align="center">
+  <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original.svg" title="terraform" alt="terraform" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-original.svg" title="ansible" alt="ansible" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" alt="Kubernetes" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="linux" alt="linux" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/powershell/powershell-original.svg" title="powershell" alt="powershell" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/azuresqldatabase/azuresqldatabase-original.svg" title="SQL" alt="SQL" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/beats/beats-original.svg" title="beats" alt="beats" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/elasticsearch/elasticsearch-original.svg" title="elasticsearch" alt="elasticsearch" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/logstash/logstash-original.svg" title="logstash" alt="logstash" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="git" alt="git" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="html5" alt="html5" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" title="css3" alt="css3" width="40" height="40"/>&nbsp;
+</div>
 
-<img src="./assets/achievements.svg" width="100%" alt="Selected achievements: vendor release, pilot success, MEPhI applied data analysis, T-Bank internship, Defense Ops, Network Detection Engineer, Database Firewall Engineer and Alfa CTF.">
+---
 
-<img src="./assets/archive-heading.svg" width="100%" alt="Public archive">
+![CodeWars profile](https://www.codewars.com/users/matthewJull/badges/large)
 
-<a href="https://github.com/darkdr1ver/writeups"><img src="./assets/archive-writeups.svg" width="100%" alt="Open writeups repository"></a>
-
-<a href="https://github.com/darkdr1ver/useful-scripts"><img src="./assets/archive-scripts.svg" width="100%" alt="Open useful-scripts repository"></a>
-
-<a href="https://darkdr1ver.github.io/"><img src="./assets/archive-site.svg" width="100%" alt="Open full portfolio website"></a>
-
-<img src="./assets/lab-footer.svg" width="100%" alt="Research. Architect. Automate. Verify.">
+<h3 align="center"><strong>📕 Feel free to check my repos!</strong></h3>
